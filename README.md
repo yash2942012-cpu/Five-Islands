@@ -1,4 +1,4 @@
-# Five-Islands
+# The Five Seals
 This game is made to have fun and annoy the player because you have to take multiple tries to beat the game because I have made it a little bit hard.
 Also designed it with a very bad 3D Graphics so a World War II PC can handle the game.
 
