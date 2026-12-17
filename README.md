@@ -1,6 +1,16 @@
 # The Five Seals
-This game is made to have fun and annoy the player because you have to take multiple tries to beat the game because I have made it a little bit hard.
-Also designed it with a very bad 3D Graphics so a World War II PC can handle the game.
+
+This game is made to have fun and annoy the player because you have to take multiple tries to beat the game because I have 
+made it a little bit hard. Even I have won this game only twice.
+
+Also designed it with a very bad 3D Graphics so a World War II PC can handle the game. Just kidding I am new at 3D games that's why the graphics are not too good.
+
+The game is simple (don't trust me its very hard), you have to read the start page it tells what you have to do and what are the Key Binds. The starter page gives you an overview of the game and you can see the rest of the game in the images below.
+
+
+#### Playable Link
+
+Try it once I bet you will loose in the first try: https://five-islands.vercel.app/
 
 ## The Game and Levels
 
@@ -28,7 +38,7 @@ Also designed it with a very bad 3D Graphics so a World War II PC can handle the
 
 <img width="959" height="470" alt="Screenshot 2026-10-25 112827" src="https://github.com/user-attachments/assets/ccf6cfe6-ff9a-448e-84f2-63583b26c1f5" />
 
-### Defeated
+### Boss Defeated
 
 <img width="954" height="476" alt="Screenshot 2026-12-13 185701" src="https://github.com/user-attachments/assets/fe6c839a-e899-4da9-b83f-93fb720516ac" />
 
@@ -44,6 +54,3 @@ Also designed it with a very bad 3D Graphics so a World War II PC can handle the
 
 <img width="959" height="471" alt="Screenshot 2026-12-13 185806" src="https://github.com/user-attachments/assets/3c28c695-067b-4a29-9a2f-b038df725a94" />
 
-## Playable Link
-
-https://five-islands.vercel.app/
