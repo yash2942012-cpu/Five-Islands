@@ -7,6 +7,7 @@ Also designed it with a very bad 3D Graphics so a World War II PC can handle the
 
 The game is simple (don't trust me its very hard), you have to read the start page it tells what you have to do and what are the Key Binds. The starter page gives you an overview of the game and you can see the rest of the game in the images below.
 
+There are some things that seems to be glitch but these are intentional like you can just go inside or right through the stones, pillars and the other objects.
 
 #### Playable Link
 
