@@ -3,7 +3,7 @@
 This game is made to have fun and annoy the player because you have to take multiple tries to beat the game because I have 
 made it a little bit hard. Even I have won this game only twice.
 
-Also designed it with a very bad 3D Graphics so a World War II PC can handle the game. Just kidding I am new at 3D games that's why the graphics are not too good.
+Also designed it with a very bad 3D Graphics so a World War II PC can handle the game.
 
 The game is simple (don't trust me its very hard), you have to read the start page it tells what you have to do and what are the Key Binds. The starter page gives you an overview of the game and you can see the rest of the game in the images below.
 
@@ -11,6 +11,7 @@ The game is simple (don't trust me its very hard), you have to read the start pa
 #### Playable Link
 
 Try it once I bet you will loose in the first try: https://five-islands.vercel.app/
+Keep an eye on your Vitality when fighting the Tidewarden.
 
 ## The Game and Levels
 
